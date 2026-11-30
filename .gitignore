@@ -1,0 +1,5 @@
+# Secrets – never commit environment files (keep the *.example ones)
+.env
+.env.*
+!.env.example
+!.env.*.example
